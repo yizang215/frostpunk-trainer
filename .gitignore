@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.spec
+*.log
+*.bak*
+*.save
+tools/fp-input.ps1
